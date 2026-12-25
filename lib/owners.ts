@@ -1,0 +1,30 @@
+// Which domain is the main (canonical) home for each product.
+// A product shown on this site but owned by another domain points its canonical there,
+// so search engines never index the same product page twice. Keep this list the same
+// on every Aditya Chemicals product site.
+export const productOwners: Record<string, string> = {
+  'magnesium-bisglycinate': 'magnesiumglycinates.com',
+  'magnesium-citrate': 'magnesiumsupplementsusa.com',
+  'magnesium-malate': 'magnesiumsupplementsusa.com',
+  'magnesium-lactate': 'magnesiumsupplementsusa.com',
+  'magnesium-gluconate': 'magnesiumsupplementsusa.com',
+  'magnesium-orotate': 'magnesiumsupplementsusa.com',
+  'magnesium-pidolate': 'magnesiumsupplementsusa.com',
+  'magnesium-succinate': 'magnesiumsupplementsusa.com',
+  'magnesium-fumarate': 'magnesiumsupplementsusa.com',
+  'magnesium-aspartate': 'magnesiumsupplementsusa.com',
+  'magnesium-taurate': 'magnesiumtaurates.com',
+  'l-carnitine-l-tartrate': 'carnitinetartrate.com',
+  'l-carnitine-fumarate': 'carnitinetartrate.com',
+  'l-carnitine-orotate': 'carnitinetartrate.com',
+  'l-carnitine-l-aspartate': 'carnitinetartrate.com',
+  'magnesium-creatine': 'magnesiumcreatine.com',
+  'creatine-malate': 'magnesiumcreatine.com',
+  'creatine-citrate': 'magnesiumcreatine.com',
+  'creatine-gluconate': 'magnesiumcreatine.com',
+  'creatine-orotate': 'magnesiumcreatine.com',
+  'glycine': 'glycineusa.com',
+  'l-lysine-hcl': 'glycineusa.com',
+  'dl-methionine': 'glycineusa.com',
+  'l-arginine-l-aspartate': 'glycineusa.com',
+};
